@@ -15,8 +15,8 @@ Tenho interesse em entender não apenas como construir sistemas, mas como estrut
 
 ## Stack
 
-**Frontend:** HTML5, CSS3, JavaScript, TypeScript  
-**Backend:** Node.js, Express  
+**Frontend:** HTML5, CSS3, JavaScript, TypeScript 
+**Backend:** Node.js, Express, SpringBoot (Java)
 **Banco de Dados:** MySQL, NoSQL  
 **Ferramentas:** Git, GitHub, Figma, Power BI  
 **Conceitos:** APIs REST, versionamento, organização de projetos, estruturação de aplicações
