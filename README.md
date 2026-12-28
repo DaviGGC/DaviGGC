@@ -1,6 +1,6 @@
 # Davi Gonçalves
 
-🎓 Engenharia de Software — 5º Período  
+🎓 Engenharia de Software — 6º Período  
 💻 Desenvolvedor Fullstack em formação  
 
 ---
